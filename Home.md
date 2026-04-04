@@ -1,3 +1,3 @@
+Rasmus ja har fixat de där du skrev här . De här är vad ja glort 
 
-
-![Notes_260402_033546](https://github.com/user-attachments/assets/e84d03c4-1edd-4305-a69f-22d32a178893)
+Skriv i högst upp på detta ta Edit bara så går de skriva å så kommer du på nått mer eller testar spelet å säger till när de slutar funka å va som gör att de inte funkar eller va som händer å kom me lite idéer gärna å kom på eller säg vad som helst ja blir glad för va som helst de till stor hjälp 
